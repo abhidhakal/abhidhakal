@@ -1,36 +1,38 @@
 # Abhinav Dhakal
 
-Independent builder & software engineer based in Kathmandu, Nepal.  
-Founder at [Klivo Studios](https://klivostudios.com) — building in-house products and engineering high-leverage software from native apps to distributed web platforms.
+I build and run my own software products from Kathmandu, Nepal. Founder of [Klivo Studios](https://klivostudios.com).
 
-[Website](https://abhinavdhakal.me) · [Klivo Studios](https://klivostudios.com) · [LinkedIn](https://www.linkedin.com/in/abhinav-dhakal-29016224a/) · [Email](mailto:dhakalabhinav4@gmail.com)
+**[Website](https://abhinavdhakal.com)** &nbsp; **[Blog](https://abhinavdhakal.com/blogs)** &nbsp; **[Book a call](https://abhinavdhakal.com/book)** &nbsp; **[LinkedIn](https://www.linkedin.com/in/abhinav-dhakal/)** &nbsp; **[X](https://x.com/abh1dh)**
 
----
+### Products
 
-### What I'm Building
+<img align="top" src="assets/aline.png" width="24" height="24" alt=""> &nbsp;**[Aline](https://alineperformance.com)**: goals, KPIs, HR, payroll and CRM in one system, for businesses in Nepal.
 
-- **[Aline](https://alinebms.com)** — All-in-one CRM, HR & payroll platform designed for growing teams and operational workflows. *(React · Node.js · PostgreSQL)*
-- **[AuthG](https://authg.abhinavdhakal.com)** — Privacy-first, open-source 2FA desktop authenticator with local AES-256-GCM encryption. *(Tauri v2 · Rust · React · TypeScript)*
-- **[Native macOS Browser](https://github.com/abhidhakal/browser)** — Minimalist native browser with intelligent omnibox and zero-flicker tab management. *(Swift · SwiftUI · WebKit)*
-- **[Relay CMS](https://relaycms.blog)** — Developer-first content platform with structured content workflows and edge APIs. *(Next.js · Cloudflare D1 · TypeScript)*
-- **[MeTric](https://github.com/abhidhakal/me-tric)** — Personal KPI & life telemetry platform translating annual ambition into daily execution pacing. *(Electron · React · TypeScript)*
-- **[Sable](https://sablepw.netlify.app/)** — Zero-knowledge client-side password manager using Web Crypto AES-256-GCM. *(React · TypeScript · Web Crypto)*
-- **[Pickxel](https://pickxel-picker.web.app/)** — Sub-second color sampler and gradient tool for web designers. *(Chrome Extension API · JavaScript)*
+<img align="top" src="assets/relay.png" width="24" height="24" alt=""> &nbsp;**[Relay](https://relaycms.blog)**: a headless CMS with a good editor, a hosted blog and a REST API.
 
----
+<img align="top" src="assets/authg.png" width="24" height="24" alt=""> &nbsp;**[AuthG](https://authg.abhinavdhakal.com)**: your Google Authenticator codes on macOS and Linux, offline and encrypted. [Source](https://github.com/abhidhakal/authg-app)
 
-### Focus & Toolkit
+<img align="top" src="assets/metric.png" width="24" height="24" alt=""> &nbsp;**[MeTric](https://me-tric.abhinavdhakal.com)**: set a goal for the year and it tells you what today needs. [Source](https://github.com/abhidhakal/me-tric)
 
-- **Desktop & Native:** Swift, SwiftUI, Rust, Tauri, Electron
-- **Web & Full-Stack:** TypeScript, React, Next.js, Node.js, FastAPI, PostgreSQL
-- **Mobile:** Flutter (Dart), iOS & Android
-- **Architecture & Security:** Zero-Knowledge Crypto, Cloudflare Edge, Distributed Systems, Product UI/UX
+<img align="top" src="assets/flux.png" width="24" height="24" alt=""> &nbsp;**[Flux](https://flux.abhinavdhakal.com)**: log expenses in two taps and see what is safe to spend today. [Source](https://github.com/abhidhakal/flux)
 
----
+<img align="top" src="assets/pickxel.png" width="24" height="24" alt=""> &nbsp;**[Pickxel](https://pickxel.abhinavdhakal.com)**: a color picker for Chrome, with Tailwind and contrast built in. [Source](https://github.com/abhidhakal/pickxel)
 
-### Experience & Studio
+### Also
 
-- **Founder & Lead Engineer** @ [Klivo Studios](https://klivostudios.com) *(2024 – Present)*  
-  Directing product engineering, systems architecture, and delivering software end-to-end.
-- **Independent Product & Contract Freelancer** *(2023 – Present)*  
-  Engineering custom SaaS, mobile apps, and developer tooling.
+- **[Roam](https://roam.abhinavdhakal.com)**: a 3D world in the browser that you can drive and fly around.
+- **[BillStash](https://billstash.app)**: scans paper receipts in the browser and tracks your spending.
+- **[Sable](https://sablepw.netlify.app)**: a zero-knowledge password manager, encrypted before anything leaves your browser.
+- **Aura Browser**: a native macOS browser in Swift and WebKit. In progress.
+
+### Writing
+
+- [Building AlineBMS for Nepal: why we're moving from PWA to mobile](https://abhinavdhakal.com/blogs/building-alinebms-for-nepal-why-we-re-moving-from-pwa-to-mobile)
+- [AlineBMS: a business management system for growing teams](https://abhinavdhakal.com/blogs/alinebms-a-business-management-system-for-growing-teams)
+- [Building, learning, and writing it down](https://abhinavdhakal.com/blogs/building-learning-and-writing-it-down)
+
+**[All posts](https://abhinavdhakal.com/blogs)**
+
+### What I work with
+
+TypeScript, React, Next.js, Astro, NestJS and PostgreSQL for the web. Swift, Rust, Tauri and Electron for desktop. Flutter and React Native for mobile. Cloudflare for most of what I host.
